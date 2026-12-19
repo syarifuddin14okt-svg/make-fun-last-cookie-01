@@ -1,6 +1,9 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Wording choice: "one crumb away" lets the excuse escalate absurdly in
+// a single beat, and a family talent show is a specific, visual dread
+// everyone recognises, which beats a generic "I was hungry" confession.
 const ENTRY = "I ate it to save Christmas: that cookie was one crumb away from starting a family talent show.";
 
 const MIN_CHARS = 1;
