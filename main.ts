@@ -26,3 +26,4 @@ if (readBack !== ENTRY) throw new Error("Read-back verification failed");
 
 console.log(`Wrote ${ENTRY.length} chars to ${outputPath} (gate ${MIN_CHARS}-${MAX_CHARS})`);
 // Parent revision: saving Christmas from a family talent show makes the theft heroic; wording and judged output kept identical.
+// Second parent pass (last-cookie): re-read the entry against the brief end to end; wording and judged output kept identical.
